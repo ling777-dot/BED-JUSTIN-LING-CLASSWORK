@@ -1,0 +1,6 @@
+$kind: http-request
+name: 11 PUT /books/0099826704/copies/1/rent  (expect 409)
+description: "Expected: 409 (same rent again)"
+url: "{{baseUrl}}/books/0099826704/copies/1/rent"
+method: PUT
+order: 11000

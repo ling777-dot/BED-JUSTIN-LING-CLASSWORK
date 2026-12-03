@@ -1,0 +1,6 @@
+$kind: http-request
+name: 03 GET /books/0099826704  (expect 200)
+description: "Expected: 200 (The Firm)"
+url: "{{baseUrl}}/books/0099826704"
+method: GET
+order: 3000

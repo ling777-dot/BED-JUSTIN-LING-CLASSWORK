@@ -1,0 +1,6 @@
+$kind: http-request
+name: 01 GET /books  (expect 200)
+description: "Expected: 200 (a list of books)"
+url: "{{baseUrl}}/books"
+method: GET
+order: 1000

@@ -1,0 +1,6 @@
+$kind: http-request
+name: 09 DELETE /books/0000000003/copies/2  (expect 404)
+description: "Expected: 404 (same delete again)"
+url: "{{baseUrl}}/books/0000000003/copies/2"
+method: DELETE
+order: 9000

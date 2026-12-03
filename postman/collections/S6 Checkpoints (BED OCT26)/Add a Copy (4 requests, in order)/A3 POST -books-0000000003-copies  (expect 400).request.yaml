@@ -1,0 +1,13 @@
+$kind: http-request
+name: A3 POST /books/0000000003/copies  (expect 400)
+description: "Expected: 400 (rate below 2.50)"
+url: "{{baseUrl}}/books/0000000003/copies"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "copyNo": 4,
+      "rentalRate": 1.0
+    }
+order: 3000

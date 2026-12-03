@@ -1,0 +1,17 @@
+$kind: http-request
+name: 05 POST /books  (expect 201)
+description: "Expected: 201 (test book 0000000005)"
+url: "{{baseUrl}}/books"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "isbn": "0000000005",
+      "title": "S6 Test Book",
+      "yearPublish": "2026",
+      "publisherId": 1,
+      "bookCat": null,
+      "authorId": 1
+    }
+order: 5000

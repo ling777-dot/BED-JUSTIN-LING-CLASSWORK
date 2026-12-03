@@ -1,0 +1,6 @@
+$kind: http-request
+name: 12 PUT /books/0099826704/copies/0/rent  (expect 400)
+description: "Expected: 400 (bad copy number)"
+url: "{{baseUrl}}/books/0099826704/copies/0/rent"
+method: PUT
+order: 12000

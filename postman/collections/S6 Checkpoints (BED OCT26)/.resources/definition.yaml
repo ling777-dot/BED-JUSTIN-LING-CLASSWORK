@@ -1,0 +1,4 @@
+$kind: collection
+description: "Session 6. Run s6-reset.sql first. Send the requests ONE AT A TIME, IN ORDER, and type each status code into s6-results.xlsx. Order matters: 08 before 09, 10 before 11 before 13."
+variables:
+  baseUrl: http://localhost:3000

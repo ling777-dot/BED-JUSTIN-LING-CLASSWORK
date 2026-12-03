@@ -1,0 +1,13 @@
+$kind: http-request
+name: A2 POST /books/0000000003/copies  (expect 409)
+description: "Expected: 409 (same request again)"
+url: "{{baseUrl}}/books/0000000003/copies"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "copyNo": 3,
+      "rentalRate": 3.0
+    }
+order: 2000

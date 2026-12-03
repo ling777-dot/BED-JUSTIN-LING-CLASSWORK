@@ -1,0 +1,13 @@
+$kind: http-request
+name: A4 POST /books/0000000099/copies  (expect 404)
+description: "Expected: 404 (no such book)"
+url: "{{baseUrl}}/books/0000000099/copies"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "copyNo": 1,
+      "rentalRate": 3.0
+    }
+order: 4000

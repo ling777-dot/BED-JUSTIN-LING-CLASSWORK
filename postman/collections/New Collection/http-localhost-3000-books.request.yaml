@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://localhost:3000/books
+description: ""
+url: http://localhost:3000/books/0000000003/copies/1
+method: DELETE
+body:
+  type: json
+  content: "{\r\n  \"rentalRate\": 1.00\r\n}"
+order: 1000

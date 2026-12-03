@@ -1,0 +1,6 @@
+$kind: http-request
+name: 08 DELETE /books/0000000003/copies/2  (expect 204)
+description: "Expected: 204 (copy 2 deleted)"
+url: "{{baseUrl}}/books/0000000003/copies/2"
+method: DELETE
+order: 8000

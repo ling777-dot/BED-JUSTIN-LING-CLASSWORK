@@ -1,0 +1,8 @@
+$kind: http-request
+name: 02 GET /books?title=dr  (expect 200)
+description: "Expected: 200 (only matching titles)"
+url: "{{baseUrl}}/books?title=dr"
+method: GET
+queryParams:
+  title: dr
+order: 2000

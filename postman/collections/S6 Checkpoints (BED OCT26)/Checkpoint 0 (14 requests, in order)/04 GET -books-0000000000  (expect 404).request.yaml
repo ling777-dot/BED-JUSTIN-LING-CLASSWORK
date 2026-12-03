@@ -1,0 +1,6 @@
+$kind: http-request
+name: 04 GET /books/0000000000  (expect 404)
+description: "Expected: 404 (no such book)"
+url: "{{baseUrl}}/books/0000000000"
+method: GET
+order: 4000
